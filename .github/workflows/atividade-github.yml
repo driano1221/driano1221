@@ -1,0 +1,44 @@
+name: Atualizar card do perfil
+
+on:
+  schedule:
+    # 06h17 no horário de Brasília.
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/atividade-github.yml"
+      - "scripts/atividade_github.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: card-do-perfil
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Consultar commits públicos e gerar o card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/atividade_github.py
+      - name: Salvar imagens atualizadas
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add assets/atividade-github.svg assets/atividade-github-compacta.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza o card de atividade do perfil"
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"

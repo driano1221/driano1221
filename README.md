@@ -29,12 +29,20 @@ Gosto de conferir se um resultado é tão bom quanto parece. No mestrado, pesqui
 | [ENSO Local Impact Explorer](https://github.com/driano1221/enso-local-impact-explorer) | Painel público de clima para 684 locais, NASA POWER × ERA5, com releases verificáveis. [App](https://kl5ug0-adriano-pires.shinyapps.io/enso-local-preview/) |
 | [15 mil mariposas de papel](https://github.com/driano1221/mariposas-2026) | Reanálise com curvas de sobrevivência de um experimento publicado na *Science*. [Post](https://driano1221.github.io/mariposas/) |
 | [Consórcios MG: Dados e Território](https://github.com/driano1221/consorcios-mg-dados-territorio) | Integração e auditoria de dados públicos sobre consórcios de saúde para a pesquisa do Ipea. [Painel](https://driano1221.github.io/consorcios-mg-dados-territorio/) |
-| [Oficina de Tradução Editorial](https://github.com/driano1221/oficina-traducao-editorial) | App que traduz PDF e EPUB para o português preservando tabelas e fórmulas, com QA e custo rastreado. |
+| [Radar Consórcios](https://github.com/driano1221/radar-consorcios-whatsapp) | Monitoramento de publicações sobre consórcios intermunicipais, com fonte e decisão registradas. [Painel](https://driano1221.github.io/radar-consorcios-whatsapp/) |
+| [Oficina de Tradução Editorial](https://github.com/driano1221/oficina-traducao-editorial) | App para traduzir EPUB e PDF para o português. Tem exemplo EPUB com tabelas e fórmulas preservadas e saída PDF para estudo. |
 | [Bot de finanças no Telegram](https://github.com/driano1221/telegram-expense-bot) | Lançamentos em linguagem natural com LLM, Supabase e 25 testes automatizados. |
 
 ## Publicação
 
-*Multiobjective Simulation-Based Optimization of Buffer and Server Allocation in Markovian Finite Queueing Networks.* International Journal of Simulation and Process Modelling (Inderscience), aceito em 2026, no prelo.
+[*Multiobjective simulation-based optimisation of buffer and server allocation in Markovian finite queueing networks*](https://doi.org/10.1504/IJSPM.2026.157760). International Journal of Simulation and Process Modelling, 23(4), 310–324. Publicado em 24 de novembro de 2026.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/atividade-github-compacta.svg">
+  <img alt="Atividade no GitHub: calendário de commits, temas e linguagens dos projetos públicos" src="./assets/atividade-github.svg" width="1040">
+</picture>
+
+<sub>Os temas são ponderados por dia de atividade em cada projeto. Atualização diária.</sub>
 
 <details>
   <summary><strong>Ferramentas e métodos</strong></summary>
