@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="403" viewBox="0 0 1040 403" role="img" aria-labelledby="title description" font-family="system-ui, Segoe UI, sans-serif">
 <title id="title">Atividade no GitHub</title>
-<desc id="description">51 dias com commits em 7 projetos públicos. 2 jun – 30 nov 2026. Os temas são ponderados por dia e projeto.</desc>
+<desc id="description">52 dias com commits em 7 projetos públicos. 4 jun – 2 dez 2026. Os temas são ponderados por dia e projeto.</desc>
 <rect x="0.5" y="0.5" width="1039" height="402" rx="15" fill="#0F141C" stroke="#303A48"/>
 <text x="30" y="49" font-size="28" fill="#F0F4F8" font-weight="600" text-anchor="start">Atividade no GitHub</text>
-<text x="1008" y="47" font-size="19" fill="#A8B2C1" font-weight="400" text-anchor="end">2 jun – 30 nov 2026</text>
+<text x="1008" y="47" font-size="19" fill="#A8B2C1" font-weight="400" text-anchor="end">4 jun – 2 dez 2026</text>
 <rect x="30" y="65" width="978" height="1" rx="0" fill="#2B3543"/>
 <text x="30" y="103" font-size="22" fill="#F0F4F8" font-weight="600" text-anchor="start">Calendário de commits</text>
 <text x="30" y="153" font-size="16" fill="#A8B2C1" font-weight="400" text-anchor="start">seg</text>
@@ -13,8 +13,6 @@
 <text x="30" y="245" font-size="16" fill="#A8B2C1" font-weight="400" text-anchor="start">sex</text>
 <text x="30" y="268" font-size="16" fill="#A8B2C1" font-weight="400" text-anchor="start">sáb</text>
 <text x="30" y="291" font-size="16" fill="#A8B2C1" font-weight="400" text-anchor="start">dom</text>
-<rect x="78" y="161" width="17" height="17" rx="3" fill="#2B3543"/>
-<rect x="78" y="184" width="17" height="17" rx="3" fill="#2B3543"/>
 <rect x="78" y="207" width="17" height="17" rx="3" fill="#2B3543"/>
 <rect x="78" y="230" width="17" height="17" rx="3" fill="#2B3543"/>
 <rect x="78" y="253" width="17" height="17" rx="3" fill="#2B3543"/>
@@ -195,41 +193,44 @@
 <rect x="611.75" y="253" width="17" height="17" rx="3" fill="#2B3543"/>
 <rect x="611.75" y="276" width="17" height="17" rx="3" fill="#7CD9C7"/>
 <rect x="633.1" y="138" width="17" height="17" rx="3" fill="#2B3543"/>
+<rect x="633.1" y="161" width="17" height="17" rx="3" fill="#7CD9C7"/>
+<rect x="633.1" y="184" width="17" height="17" rx="3" fill="#2B3543"/>
 <text x="78" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">jun</text>
 <text x="163.4" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">jul</text>
 <text x="248.8" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">ago</text>
 <text x="355.55" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">set</text>
 <text x="440.95" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">out</text>
 <text x="526.35" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">nov</text>
+<text x="633.1" y="127" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">dez</text>
 <rect x="30" y="312" width="12" height="12" rx="3" fill="#7CD9C7"/>
 <text x="49" y="323" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">Com atividade</text>
 <rect x="185" y="312" width="12" height="12" rx="3" fill="#2B3543"/>
 <text x="204" y="323" font-size="17" fill="#A8B2C1" font-weight="400" text-anchor="start">Sem atividade</text>
 <text x="665" y="103" font-size="22" fill="#F0F4F8" font-weight="600" text-anchor="start">Temas dos projetos</text>
 <text x="665" y="139" font-size="17.5" fill="#F0F4F8" font-weight="400" text-anchor="start">Políticas e dados públicos</text>
-<text x="1008" y="139" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">37,9%</text>
+<text x="1008" y="139" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">38,1%</text>
 <rect x="665" y="149" width="343" height="3" rx="1.5" fill="#2B3543"/>
-<rect x="665" y="149" width="130.008" height="3" rx="1.5" fill="#7CD9C7"/>
+<rect x="665" y="149" width="130.667" height="3" rx="1.5" fill="#7CD9C7"/>
 <text x="665" y="171" font-size="17.5" fill="#F0F4F8" font-weight="400" text-anchor="start">Automação e monitoramento</text>
-<text x="1008" y="171" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">22,6%</text>
+<text x="1008" y="171" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">23,0%</text>
 <rect x="665" y="181" width="343" height="3" rx="1.5" fill="#2B3543"/>
-<rect x="665" y="181" width="77.4516" height="3" rx="1.5" fill="#7CD9C7"/>
+<rect x="665" y="181" width="78.9444" height="3" rx="1.5" fill="#7CD9C7"/>
 <text x="665" y="203" font-size="17.5" fill="#F0F4F8" font-weight="400" text-anchor="start">Estatística aplicada</text>
-<text x="1008" y="203" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">16,9%</text>
+<text x="1008" y="203" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">16,7%</text>
 <rect x="665" y="213" width="343" height="3" rx="1.5" fill="#2B3543"/>
-<rect x="665" y="213" width="58.0887" height="3" rx="1.5" fill="#7CD9C7"/>
+<rect x="665" y="213" width="57.1667" height="3" rx="1.5" fill="#7CD9C7"/>
 <text x="665" y="235" font-size="17.5" fill="#F0F4F8" font-weight="400" text-anchor="start">Aprendizado por reforço</text>
-<text x="1008" y="235" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">9,7%</text>
+<text x="1008" y="235" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">9,5%</text>
 <rect x="665" y="245" width="343" height="3" rx="1.5" fill="#2B3543"/>
-<rect x="665" y="245" width="33.1935" height="3" rx="1.5" fill="#7CD9C7"/>
+<rect x="665" y="245" width="32.6667" height="3" rx="1.5" fill="#7CD9C7"/>
 <text x="665" y="267" font-size="17.5" fill="#F0F4F8" font-weight="400" text-anchor="start">Clima e meio ambiente</text>
-<text x="1008" y="267" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">8,1%</text>
+<text x="1008" y="267" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">7,9%</text>
 <rect x="665" y="277" width="343" height="3" rx="1.5" fill="#2B3543"/>
-<rect x="665" y="277" width="27.6613" height="3" rx="1.5" fill="#7CD9C7"/>
+<rect x="665" y="277" width="27.2222" height="3" rx="1.5" fill="#7CD9C7"/>
 <text x="665" y="299" font-size="17.5" fill="#F0F4F8" font-weight="400" text-anchor="start">IA generativa</text>
 <text x="1008" y="299" font-size="17.5" fill="#F0F4F8" font-weight="600" text-anchor="end">4,8%</text>
 <rect x="665" y="309" width="343" height="3" rx="1.5" fill="#2B3543"/>
-<rect x="665" y="309" width="16.5968" height="3" rx="1.5" fill="#7CD9C7"/>
+<rect x="665" y="309" width="16.3333" height="3" rx="1.5" fill="#7CD9C7"/>
 <rect x="30" y="348" width="978" height="1" rx="0" fill="#2B3543"/>
 <text x="30" y="378" font-size="18" fill="#F0F4F8" font-weight="600" text-anchor="start">Linguagens nos projetos</text>
 <text x="265" y="378" font-size="18" fill="#F0F4F8" font-weight="400" text-anchor="start">Python  ·  R  ·  JavaScript  ·  C++  ·  SQL</text>
