@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="613" viewBox="0 0 390 613" role="img" aria-labelledby="title description" font-family="system-ui, Segoe UI, sans-serif">
 <title id="title">Atividade no GitHub</title>
-<desc id="description">52 dias com commits em 7 projetos públicos. 4 jun – 2 dez 2026. Os temas são ponderados por dia e projeto.</desc>
+<desc id="description">52 dias com commits em 7 projetos públicos. 5 jun – 3 dez 2026. Os temas são ponderados por dia e projeto.</desc>
 <rect x="0.5" y="0.5" width="389" height="612" rx="15" fill="#0F141C" stroke="#303A48"/>
 <text x="20" y="41" font-size="23" fill="#F0F4F8" font-weight="600" text-anchor="start">Atividade no GitHub</text>
-<text x="20" y="65" font-size="15" fill="#A8B2C1" font-weight="400" text-anchor="start">4 jun – 2 dez 2026</text>
+<text x="20" y="65" font-size="15" fill="#A8B2C1" font-weight="400" text-anchor="start">5 jun – 3 dez 2026</text>
 <rect x="20" y="80" width="350" height="1" rx="0" fill="#2B3543"/>
 <text x="20" y="109" font-size="18" fill="#F0F4F8" font-weight="600" text-anchor="start">Calendário de commits</text>
 <text x="20" y="151.5" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">seg</text>
@@ -13,7 +13,6 @@
 <text x="20" y="219.5" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">sex</text>
 <text x="20" y="236.5" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">sáb</text>
 <text x="20" y="253.5" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">dom</text>
-<rect x="45" y="195" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
 <rect x="45" y="212" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
 <rect x="45" y="229" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
 <rect x="45" y="246" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
@@ -195,6 +194,7 @@
 <rect x="363.5" y="144" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
 <rect x="363.5" y="161" width="9.5" height="9.5" rx="2" fill="#7CD9C7"/>
 <rect x="363.5" y="178" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
+<rect x="363.5" y="195" width="9.5" height="9.5" rx="2" fill="#2B3543"/>
 <text x="45" y="133" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">jun</text>
 <text x="94" y="133" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">jul</text>
 <text x="143" y="133" font-size="12" fill="#A8B2C1" font-weight="400" text-anchor="start">ago</text>
